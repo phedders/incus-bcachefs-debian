@@ -7,10 +7,10 @@ export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
 # Don't build binaries we don't ship
 # NOTE -- incus-agent is listed here, as it is compiled as a statically-linked binary below
-export DH_GOLANG_EXCLUDES := deps dev_incus-client generate sysinfo test/mini-oidc test/tls2jwt incus-agent
+export DH_GOLANG_EXCLUDES := deps dev_incus-client generate sysinfo test/mini-oidc test/operation-wait test/tls2jwt incus-agent
 
 # Include various test and other support files
-export DH_GOLANG_INSTALL_EXTRA := test/ shared/subprocess/testscript/ internal/server/instance/drivers/agent-loader/ internal/server/metadata/configuration.json
+export DH_GOLANG_INSTALL_EXTRA := internal/server/instance/drivers/agent-loader/ internal/server/metadata/configuration.json po/catalogs/ shared/subprocess/testscript/ test/
 
 %:
 	dh $@ --builddirectory=_build --buildsystem=golang --with=golang
@@ -69,7 +69,7 @@ override_dh_auto_install:
 
 	# Need to rename various config files here, as dh_install cannot rename files
 	install -Dpm 0644 debian/incus-base.dnsmasq debian/tmp/etc/dnsmasq.d-available/incus
-	install -Dpm 0644 debian/incus-base.sysctl debian/tmp/etc/sysctl.d/10-incus-inotify.conf
+	install -Dpm 0644 debian/incus-base.sysctl debian/tmp/usr/lib/sysctl.d/10-incus-inotify.conf
 
 override_dh_install:
 	dh_install

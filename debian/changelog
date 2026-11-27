@@ -1,3 +1,53 @@
+incus (7.7.0-1~exp1) experimental; urgency=medium
+
+  * New upstream feature release:
+    - Includes fixes for the following security issues:
+      * GHSA-63p9-v6jg-fvvp
+      * GHSA-hw96-p258-g4jg
+      * GHSA-92jx-73cc-wf5v
+      * GHSA-48vp-j46r-q79m
+      * GHSA-992p-fqxp-43w6
+      * GHSA-xw8w-vwh3-9w5v
+      * GHSA-gg58-ppxh-6h48
+      * GHSA-6g98-m9m8-cggj
+      * GHSA-wm96-rxh7-f5w2
+      * GHSA-37v2-35hc-m379
+      * GHSA-whqq-3g5w-5p5w
+      * GHSA-3jgx-fpg2-x499
+      * GHSA-23fc-ggg4-5r2r
+      * GHSA-v855-hxm9-5pwg
+      * GHSA-9pvj-5r2h-r873
+      * GHSA-fg2p-r659-c4q8
+      * GHSA-44g3-g988-46rg
+      * GHSA-4j59-4pqh-f3qm
+      * GHSA-8553-6xmq-7g3g
+      * GHSA-8m9x-vx2q-7f9q
+      * GHSA-5pf7-5wqc-rp52
+      * GHSA-28m6-7v43-rr8m
+      * GHSA-p8fx-6xxm-25wh
+      * GHSA-mmh3-jfjc-6vc2
+      * GHSA-4375-qwr5-8vjj
+      * GHSA-42x8-664j-84w8
+      * GHSA-cp5w-98j2-x2hv
+      * GHSA-9m5m-cr24-m367
+      * GHSA-cwm9-v375-rgvv
+      * GHSA-wgg4-rrw6-c64w
+      * GHSA-r69q-f272-2qmr
+      * GHSA-cm79-v2v8-5grh
+      * GHSA-r69f-pwfc-cwrr
+      * GHSA-537m-jhcr-hxmm
+      * GHSA-chhj-pwx6-9cx3
+      * GHSA-hm9p-jjr8-3jp8
+      * GHSA-j5qp-xv8h-whfp
+      * GHSA-cxqx-x785-5926
+      * GHSA-7643-2vqq-56p3
+      * GHSA-3c9p-936j-gv99
+    - Drop patch applied upstream
+    - Update DH_GOLANG_EXCLUDES in d/rules
+  * Sync packaging changes from unstable
+
+ -- Mathias Gibbens <gibmat@debian.org>  Fri, 27 Nov 2026 18:57:49 +0000
+
 incus (7.6.0-1~exp1) experimental; urgency=medium
 
   * New upstream feature release:
