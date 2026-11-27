@@ -52,24 +52,24 @@ incus (7.6.0-1~exp1) experimental; urgency=medium
 
   * New upstream feature release:
     - Includes fixes for the following security issues:
-      * GHSA-5pgx-q9xx-j3qv
-      * GHSA-jcw9-v2ff-8m79
-      * GHSA-xg75-xf37-cph9
-      * GHSA-p45f-gqqj-6qq3
-      * GHSA-q9fc-p923-6vp7
-      * GHSA-cwg9-8mc4-hf7j
-      * GHSA-5c64-j5m6-8433
-      * GHSA-3wxw-5gh2-j2x2
-      * GHSA-3rgf-297m-775x
-      * GHSA-9c46-v3hw-v6m8
-      * GHSA-h2j8-4crh-vhfc
-      * GHSA-8r3h-vc36-6xpx
-      * GHSA-v736-5xp3-jghf
-      * GHSA-x6pw-mh5w-pq73
-      * GHSA-pf5w-m8m6-5265
-      * GHSA-f7xp-22ph-v444
-      * GHSA-9f75-5fjw-5jvv
-      * GHSA-8mgx-h4v8-xqv2
+      * CVE-2026-130769 / GHSA-x6pw-mh5w-pq73
+      * CVE-2026-130770 / GHSA-3rgf-297m-775x
+      * CVE-2026-130771 / GHSA-5pgx-q9xx-j3qv
+      * CVE-2026-130772 / GHSA-pf5w-m8m6-5265
+      * CVE-2026-130773 / GHSA-jcw9-v2ff-8m79
+      * CVE-2026-130774 / GHSA-9c46-v3hw-v6m8
+      * CVE-2026-130775 / GHSA-f7xp-22ph-v444
+      * CVE-2026-130776 / GHSA-h2j8-4crh-vhfc
+      * CVE-2026-130777 / GHSA-9f75-5fjw-5jvv
+      * CVE-2026-130778 / GHSA-xg75-xf37-cph9
+      * CVE-2026-130779 / GHSA-p45f-gqqj-6qq3
+      * CVE-2026-130780 / GHSA-q9fc-p923-6vp7
+      * CVE-2026-130781 / GHSA-8mgx-h4v8-xqv2
+      * CVE-2026-130782 / GHSA-8r3h-vc36-6xpx
+      * CVE-2026-130783 / GHSA-cwg9-8mc4-hf7j
+      * CVE-2026-130784 / GHSA-5c64-j5m6-8433
+      * CVE-2026-130785 / GHSA-v736-5xp3-jghf
+      * CVE-2026-130786 / GHSA-3wxw-5gh2-j2x2
     - Update minimum required versions of a couple dependencies
     - Drop patches applied upstream
     - Cherry-pick fix for incus-user regression
@@ -80,24 +80,24 @@ incus (7.6.0-1~exp1) experimental; urgency=medium
 incus (7.0.2-3) unstable; urgency=high
 
   * Cherry-pick fixes for the following security issues:
-    - GHSA-5pgx-q9xx-j3qv
-    - GHSA-jcw9-v2ff-8m79
-    - GHSA-xg75-xf37-cph9
-    - GHSA-p45f-gqqj-6qq3
-    - GHSA-q9fc-p923-6vp7
-    - GHSA-cwg9-8mc4-hf7j
-    - GHSA-5c64-j5m6-8433
-    - GHSA-3wxw-5gh2-j2x2
-    - GHSA-3rgf-297m-775x
-    - GHSA-9c46-v3hw-v6m8
-    - GHSA-h2j8-4crh-vhfc
-    - GHSA-8r3h-vc36-6xpx
-    - GHSA-v736-5xp3-jghf
-    - GHSA-x6pw-mh5w-pq73
-    - GHSA-pf5w-m8m6-5265
-    - GHSA-f7xp-22ph-v444
-    - GHSA-9f75-5fjw-5jvv
-    - GHSA-8mgx-h4v8-xqv2
+    - CVE-2026-130769 / GHSA-x6pw-mh5w-pq73
+    - CVE-2026-130770 / GHSA-3rgf-297m-775x
+    - CVE-2026-130771 / GHSA-5pgx-q9xx-j3qv
+    - CVE-2026-130772 / GHSA-pf5w-m8m6-5265
+    - CVE-2026-130773 / GHSA-jcw9-v2ff-8m79
+    - CVE-2026-130774 / GHSA-9c46-v3hw-v6m8
+    - CVE-2026-130775 / GHSA-f7xp-22ph-v444
+    - CVE-2026-130776 / GHSA-h2j8-4crh-vhfc
+    - CVE-2026-130777 / GHSA-9f75-5fjw-5jvv
+    - CVE-2026-130778 / GHSA-xg75-xf37-cph9
+    - CVE-2026-130779 / GHSA-p45f-gqqj-6qq3
+    - CVE-2026-130780 / GHSA-q9fc-p923-6vp7
+    - CVE-2026-130781 / GHSA-8mgx-h4v8-xqv2
+    - CVE-2026-130782 / GHSA-8r3h-vc36-6xpx
+    - CVE-2026-130783 / GHSA-cwg9-8mc4-hf7j
+    - CVE-2026-130784 / GHSA-5c64-j5m6-8433
+    - CVE-2026-130785 / GHSA-v736-5xp3-jghf
+    - CVE-2026-130786 / GHSA-3wxw-5gh2-j2x2
   * Drop unneeded lintian override
 
  -- Mathias Gibbens <gibmat@debian.org>  Thu, 29 Oct 2026 17:47:40 +0000
