@@ -2,6 +2,9 @@ incus (7.7.0-1~exp1) experimental; urgency=medium
 
   * New upstream feature release:
     - Includes fixes for the following security issues:
+      * CVE-2026-115843 / GHSA-hfwr-h8hx-pw2g
+      * CVE-2026-127154 / GHSA-f5f6-6x9q-gh3f
+      * CVE-2026-127162 / GHSA-25w7-6vhq-9xqg
       * GHSA-63p9-v6jg-fvvp
       * GHSA-hw96-p258-g4jg
       * GHSA-92jx-73cc-wf5v
@@ -42,6 +45,9 @@ incus (7.7.0-1~exp1) experimental; urgency=medium
       * GHSA-cxqx-x785-5926
       * GHSA-7643-2vqq-56p3
       * GHSA-3c9p-936j-gv99
+      * GHSA-m976-4gjw-7vhp
+      * GHSA-f886-r3x9-fp2r
+      * GHSA-5jh2-v77p-jr6q
     - Drop patch applied upstream
     - Update DH_GOLANG_EXCLUDES in d/rules
   * Sync packaging changes from unstable
