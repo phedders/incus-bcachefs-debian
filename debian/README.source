@@ -10,7 +10,7 @@ Versioning
 
 Local builds carry a +bcachefsN suffix on the Debian revision, for example:
 
-    incus (7.6.0-1~exp1+bcachefs3) experimental; urgency=medium
+    incus (7.7.0-1~exp1+bcachefs1) experimental; urgency=medium
 
 The suffix is deliberate:
 
@@ -33,7 +33,7 @@ canonical/lxd-ui:
     https://github.com/zabbly/incus-ui-canonical
 
 debian/build-ui.sh clones the tag pinned in INCUS_UI_TAG (currently
-incus-0.22.1), applies the same re-branding as zabbly/incus, and runs the
+incus-0.23.1.1), applies the same re-branding as zabbly/incus, and runs the
 yarn build. It needs network access, git, nodejs and npm; set INCUS_UI_SRC
 to reuse an existing checkout.
 

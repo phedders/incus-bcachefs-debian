@@ -2,7 +2,7 @@
 set -eu
 
 # Build the Incus web interface from the pinned zabbly fork.
-TAG="${INCUS_UI_TAG:-incus-0.22.1}"
+TAG="${INCUS_UI_TAG:-incus-0.23.1.1}"
 URL="${INCUS_UI_URL:-https://github.com/zabbly/incus-ui-canonical.git}"
 ROOT="$(pwd)"
 SRC="${INCUS_UI_SRC:-${ROOT}/ui-src}"
