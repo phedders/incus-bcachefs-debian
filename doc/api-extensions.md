@@ -3614,6 +3614,66 @@ is moved along with the virtual machine when it moves to another cluster member.
 
 This adds a new `variant` configuration key to both `sriov` networks and NICs, allowing to set the VFIO driver to use (either no value to keep the generic `vfio-pci` driver, or `mlx5` for `mlx5_vfio_pci`). This allows native VFIO live-migration of SR-IOV NICs.
 
+## `pci_rebar`
+
+This adds support for PCIe resizable BARs to the `pci` and `gpu` (physical) devices of virtual machines.
+
+The new `rebar.<N>.size` configuration keys set the size of BAR `N` on the host before the device is passed to the VM, with the original size restored when the instance stops.
+
+## `image_volume_size_hint`
+
+This adds a new image property, `volume.size_hint`, which sets the size of the cached image volume of a container image on block backed storage pools when it's smaller than the pool's `volume.size`.
+
+## `network_allocations_project`
+
+Adds the `project` field to the network allocations API response, holding the project of the network.
+
+## `storage_lvm_snapshot_chunk_size`
+
+Adds the `lvm.snapshots.chunk_size` volume configuration key (and its `volume.lvm.snapshots.chunk_size` pool default) to set the copy-on-write chunk size of snapshots on LVM pools that don't use a thin pool.
+
+## `nic_bridged_vlan_ingress`
+
+This adds a new `vlan.ingress` option to `bridged` NICs, to `physical` NICs and to `physical` networks whose parent is a bridge, used for private VLANs where the return traffic for the untagged VLAN comes in on a separate ingress VLAN.
+
+## `network_dns_domain_none`
+
+Adds support for the `none` value on the `dns.domain` and `dns.search` options of `bridge` and `ovn` networks, which stops the domain or search list from being advertised to the instances.
+
+## `events_target`
+
+Adds the `target` query parameter to `GET /1.0/events` to get the event stream of a specific cluster member.
+
+## `network_ovn_parent_shared`
+
+The `parent` of an OVN network can now be a network of the default project shared into the network's project through `restricted.networks.access`.
+
+## `instance_migration_keep_paused`
+
+Adds a `keep_paused` field to `POST /1.0/instances/{name}` for live migrations to another server.
+When set, the instance is left paused on the source once the target runs it, rather than resumed.
+It can then be deleted, as `incus move` does, or resumed like any paused instance.
+## `nic_routed_acls`
+
+This adds support for network ACLs on `routed` NICs, through the `security.acls`, `security.acls.default.ingress.action`,
+`security.acls.default.egress.action`, `security.acls.default.ingress.logged` and `security.acls.default.egress.logged`
+configuration keys. The ACLs are taken from the instance's effective network project, and applied by `nftables` on the
+host side of the NIC.
+
+## `kernel_boot`
+
+When a `kernel.uki` or a `kernel.img` file is present at the root of the configuration volume of a VM, the instance boots it through the Direct Linux Boot feature of QEMU.
+With `kernel.uki`, the UKI is booted by the UEFI firmware, so it must be signed with a key trusted by the firmware unless `security.secureboot` is disabled.
+With `kernel.img`, UEFI is disabled. An `initrd.img` file next to it is used as the `initrd` and the content of a `kernel.cmdline` file as the kernel command line.
+For both, the new `boot.kernel.cmdline` configuration key overrides the kernel command line.
+## `storage_volume_backup_import`
+
+Adds a `backup` source type to `POST /1.0/storage-pools/{poolName}/volumes/custom`, which has the server download a custom volume backup and import it.
+The backup source is described by `source.backup`, with `type` set to `url` and the HTTP or HTTPS URL to fetch in `url`.
+This is exposed as `incus storage volume import-url`.
+
+This also adds the `restricted.backups.servers` project option, the list of servers a restricted project may import backups from.
+
 ## `storage_driver_bcachefs`
 
 This adds a bcachefs storage driver.
