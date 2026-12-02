@@ -55,6 +55,9 @@ jobs:
           # Keep dh-runit from experimental: its generated dependency is
           # satisfied by the runit-helper version in testing and unstable.
           printf 'Package: dh-runit runit-helper\nPin: release a=experimental\nPin-Priority: 100\n' > /etc/apt/preferences.d/dh-runit.pref
+          # Keep Node.js from the base suite: experimental's version needs
+          # libraries that are not in testing yet.
+          printf 'Package: nodejs npm nodejs-doc\nPin: release a=experimental\nPin-Priority: 100\n' > /etc/apt/preferences.d/nodejs.pref
 
       - name: Install build dependencies
         run: |
