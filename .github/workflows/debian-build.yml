@@ -57,7 +57,7 @@ jobs:
           printf 'Package: dh-runit runit-helper\nPin: release a=experimental\nPin-Priority: 100\n' > /etc/apt/preferences.d/dh-runit.pref
           # Keep Node.js from the base suite: experimental's version needs
           # libraries that are not in testing yet.
-          printf 'Package: nodejs npm nodejs-doc\nPin: release a=experimental\nPin-Priority: 100\n' > /etc/apt/preferences.d/nodejs.pref
+          printf 'Package: nodejs npm nodejs-doc libnode* node-gyp\nPin: release a=experimental\nPin-Priority: 100\n' > /etc/apt/preferences.d/nodejs.pref
 
       - name: Install build dependencies
         run: |
